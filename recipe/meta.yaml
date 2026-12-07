@@ -1,4 +1,4 @@
-{% set version = "13.5.37" %}
+{% set version = "13.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-sbsa" %}  # [aarch64 and arm_variant_type == "sbsa"]
@@ -10,10 +10,10 @@
 
 {% set soname = version.split(".")[0] %}
 
-{% set sha256 = "20540c238df480989e83d2d383028903bc8e46bd61114298e0be0d8112166bf9" %}  # [linux64]
-{% set sha256 = "94edfc213d8fd4e3daac64d31de3e326adf02b9cab5513a17e8a9e4239f41cc6" %}  # [aarch64]
-{% set sha256 = "f730a85cf6d844dc596adb20a54c1eeb00279d6b75d67bcd75a1bc614113c23f" %}  # [win64]
-{% set sha256 = "47e46b7e3b1cff7180c2c97741d0db66b7236e73a2c8398aeb19139f8f275140" %}  # [win and arm64]
+{% set sha256 = "c89fa5700daa08c80d1f4c0b787b71130e23ae7c5e0bf90ea817c50c959df15d" %}  # [linux64]
+{% set sha256 = "d468cc9acd8ff45df7631b502b6a3b2cecc75681bb6bf2d87cae943ef8bf3f53" %}  # [aarch64]
+{% set sha256 = "d62f051ae3c5197e6e9cdafe455291f654c564b0aa3728d041e2c7d20a87edb2" %}  # [win64]
+{% set sha256 = "418416f0280bb93b49f44eb19a1edecf74e73399978f47a7e8a422c97dccba4c" %}  # [win and arm64]
 
 package:
   name: cuda-ctadvisor-split
